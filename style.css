@@ -164,3 +164,6 @@ a.tag:hover { text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
+span.tag { white-space: nowrap; color: var(--muted); }
+span.tag::before { content: "["; }
+span.tag::after { content: "]"; }
